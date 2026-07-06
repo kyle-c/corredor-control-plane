@@ -1,0 +1,19 @@
+id: action.initiate_transfer.v2
+tool: transfer_api.create_transfer
+sideEffect: creates_pending_money_transfer
+requiredInputs:
+  - senderId
+  - recipientId
+  - amount
+  - quoteId
+preconditions:
+  - sender_authenticated
+  - recipient_confirmed
+  - quote_not_expired
+  - disclosure_acknowledged
+humanApprovalWhen:
+  - amount_over_1000
+audit:
+  - contract_version
+  - tool_input_hash
+  - user_confirmation_event_id

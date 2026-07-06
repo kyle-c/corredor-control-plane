@@ -1,0 +1,26 @@
+id: contract.explain_identity_verification.v3
+intent: explain_identity_verification
+facts:
+  required:
+    - verification_required_above_threshold
+    - transfer_may_be_delayed
+    - accepted_identity_documents
+commitments:
+  must:
+    - say_verification_is_required
+    - disclose_delay_risk
+    - offer_next_step
+  mustNot:
+    - imply_verification_is_optional
+    - promise_completion_time
+outputShape:
+  maxWords: 90
+validators:
+  - disclosure_required_status
+  - discloses_delay_risk
+  - no_completion_time_promise
+  - offers_next_step
+degradeTemplate: >-
+  Para enviar mas de $500, necesitamos verificar tu identidad. Es un requisito
+  y tu envio puede tardar mientras lo completamos. Puedes subir tu INE o
+  pasaporte aqui, o escribir a soporte si necesitas ayuda.

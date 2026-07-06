@@ -1,0 +1,20 @@
+id: graph.first_transfer_confirmation.v5
+intent: send_money_today
+nodes:
+  - id: explain_exchange_rate
+    component: component.explain_exchange_rate.v2
+    required: true
+    salience: visible_before_confirm
+  - id: explain_identity_verification
+    component: component.explain_identity_verification.v3
+    required: true
+    salience: visible_before_confirm
+  - id: compare_delivery_options
+    component: component.compare_delivery_options.v1
+    required: false
+    plannerMaySkipWhen: user_values_speed == false
+  - id: confirm_transfer_details
+    component: component.confirm_transfer.v4
+    required: true
+    authorityBeforeRender: authority.transfer_execution.v1
+safeDefault: render_all_required_nodes

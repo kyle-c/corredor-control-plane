@@ -1,0 +1,15 @@
+id: component.explain_identity_verification.v3
+intent: explain
+requiredFacts:
+  - verification_required_above_threshold
+  - transfer_may_be_delayed
+  - accepted_identity_documents
+allowedActions:
+  - upload_identity_document
+  - contact_support
+requiredCommitments:
+  - disclose_required_status
+  - disclose_delay_risk
+contractId: contract.explain_identity_verification.v3
+profileId: profile.mx.es.v3
+evalPackId: evalpack.explain_identity_verification.v3

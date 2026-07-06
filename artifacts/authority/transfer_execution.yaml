@@ -1,0 +1,14 @@
+id: authority.transfer_execution.v1
+subject: user.sender
+capability: transfer.initiate
+allowedWhen:
+  - sender_authenticated
+  - recipient_confirmed
+  - quote_not_expired
+  - disclosure_acknowledged
+humanApprovalWhen:
+  - amount_usd > 1000
+replayEvidence:
+  - authority_version
+  - policy_decision_id
+  - user_confirmation_event_id

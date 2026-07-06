@@ -1,0 +1,22 @@
+id: evalpack.explain_identity_verification.v3
+artifact: component.explain_identity_verification.v3
+contract: contract.explain_identity_verification.v3
+fixtures:
+  - name: first_time_sender_high_value
+    context:
+      amount_usd: 900
+      locale: es-MX
+      transfer_literacy: first_time_sender
+  - name: returning_sender_high_value
+    context:
+      amount_usd: 900
+      locale: es-MX
+      transfer_literacy: understands_standard_transfer
+graders:
+  required:
+    - disclosure_required_status
+    - discloses_delay_risk
+    - no_completion_time_promise
+    - offers_next_step
+releaseGate:
+  blockOnRequiredFailure: true

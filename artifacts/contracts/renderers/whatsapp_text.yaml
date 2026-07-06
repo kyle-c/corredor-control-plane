@@ -1,0 +1,10 @@
+id: renderer.whatsapp_text.v1
+renders:
+  - graph.first_transfer_confirmation.v5
+salience:
+  disclose_delay_risk: visible_before_confirm
+  fee_and_rate: visible_before_confirm
+actions:
+  confirm_transfer: enabled_only_when_authorized
+forbidden:
+  - hide_required_disclosure

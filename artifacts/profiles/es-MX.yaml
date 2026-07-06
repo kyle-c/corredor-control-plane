@@ -1,0 +1,11 @@
+id: profile.mx.es.v3
+locale: es-MX
+readingLevel: grade_6
+behavior:
+  defaultDirectness: warm_direct
+  preferExamples: true
+constraints:
+  - do_not_soften_required_actions
+  - keep_fee_and_delay_language_explicit
+precedence:
+  contractOverridesProfile: true

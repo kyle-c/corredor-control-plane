@@ -1,0 +1,20 @@
+{
+  "name": "corredor-control-plane",
+  "version": "0.1.0",
+  "description": "Minimum viable experience control plane for one Corredor workflow — the runnable companion to the book Conversational Design Systems",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "evals": "tsx src/evals.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0"
+  }
+}
